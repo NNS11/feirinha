@@ -78,6 +78,7 @@ async function lidarClique(eventoDeClique) {
         }
     }
 
+    
     const btnEditar = eventoDeClique.target.closest('.btn-Editar')
     if (btnEditar){
         const idProduto = btnEditar.dataset.id
